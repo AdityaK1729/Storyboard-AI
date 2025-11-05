@@ -1,0 +1,5 @@
+{
+  "name": "Storyboard AI",
+  "description": "An application that takes a script, breaks it down into scenes using Gemini, and generates a visual storyboard sequence using an AI image generation model. It also features a helpful AI chatbot.",
+  "requestFramePermissions": []
+}
